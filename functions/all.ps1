@@ -29,6 +29,7 @@ if (-not "$emulationPath") {
 . "$env:APPDATA\EmuDeck\backend\functions\appImageInit.ps1"
 . "$env:APPDATA\EmuDeck\backend\functions\autofix.ps1"
 
+. "$env:APPDATA\EmuDeck\backend\functions\EmuScripts\emuDeckKytyPS5.ps1"
 . "$env:APPDATA\EmuDeck\backend\functions\EmuScripts\emuDeckModel2.ps1"
 . "$env:APPDATA\EmuDeck\backend\functions\EmuScripts\emuDeckZSNES.ps1"
 . "$env:APPDATA\EmuDeck\backend\functions\EmuScripts\emuDeckBigPemu.ps1"
