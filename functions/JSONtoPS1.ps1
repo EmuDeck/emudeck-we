@@ -55,6 +55,7 @@ function JSONtoPS1(){
 	$SetupSupermodel= $myJson.overwriteConfigEmus.supermodel.status
 	$SetupModel2= $myJson.overwriteConfigEmus.model2.status
 	$SetupZSNES= $myJson.overwriteConfigEmus.zsnes.status
+	$SetupKYTYPS5 = $myJson.overwriteConfigEmus.kytyps5.status
 
 	setSettinginFile("`$mode=`"$mode`"")
 	setSettinginFile("`$doSetupRA=`"$SetupRA`"")
@@ -84,6 +85,7 @@ function JSONtoPS1(){
 	setSettinginFile("`$doSetupSupermodel=`"$SetupSupermodel`"")
 	setSettinginFile("`$doSetupModel2=`"$SetupModel2`"")
 	setSettinginFile("`$doSetupZSNES=`"$SetupZSNES`"")
+	setSettinginFile("`$doSetupKYTYPS5=`"$SetupKYTYPS5`"")
 
 
 	#Install all systems by default
@@ -111,6 +113,7 @@ function JSONtoPS1(){
 	$InstallSupermodel = $myJson.installEmus.supermodel.status
 	$InstallModel2 = $myJson.installEmus.model2.status
 	$InstallZSNES= $myJson.installEmus.zsnes.status
+	$InstallKYTYPS5 = $myJson.installEmus.kytyps5.status
 
 
 	#Frontends
@@ -143,6 +146,7 @@ function JSONtoPS1(){
 	setSettinginFile("`$doInstallSupermodel=`"$InstallSupermodel`"")
 	setSettinginFile("`$doInstallModel2=`"$InstallModel2`"")
 	setSettinginFile("`$doInstallZSNES=`"$InstallZSNES`"")
+	setSettinginFile("`$doInstallKYTYPS5=`"$InstallKYTYPS5`"")
 
 
 

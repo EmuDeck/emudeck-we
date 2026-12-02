@@ -229,6 +229,12 @@ if (-not($test) -and $doInstallZSNES -eq "true") {
     ZSNES_install
 }
 
+#KytyPS5
+$test=Test-Path -Path "$emusPath\kytyps5\kyty_launcher.exe"
+if(-not($test) -and $doInstallKYTYPS5 -eq "true" ){
+    KYTYPS5_install
+}
+
 
 #
 # Emus Configuration
@@ -360,6 +366,11 @@ if ("$doSetupModel2" -eq "true") {
 if ("$doSetupZSNES" -eq "true") {
     ZSNES_init
     $setupSaves += "ZSNES_setupSaves;"
+}
+
+if ( "$doSetupKYTYPS5" -eq "true" ){
+    KYTYPS5_init
+    $setupSaves+="KYTYPS5_setupSaves;"
 }
 
 setMSG 'Configuring Save folders'

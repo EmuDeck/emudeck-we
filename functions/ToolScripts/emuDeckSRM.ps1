@@ -178,6 +178,9 @@ function SRM_createParsers(){
 	if ((ZSNES_IsInstalled) -ne "true"){
 		$exclusionList=$exclusionList+"nintendo_snes-zsnes.json"
 	}
+	if ((KYTYPS5_IsInstalled) -ne "true"){
+		$exclusionList=$exclusionList+"sony_ps5-kytyps5.json"
+	}
 
 	Start-Sleep -Seconds 1
 
