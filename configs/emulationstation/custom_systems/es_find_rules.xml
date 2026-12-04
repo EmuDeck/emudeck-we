@@ -29,6 +29,12 @@
 		<entry>%ESPATH%\..\Emulators\shadps4-qt\shadps4.exe</entry>
 	</rule>
 </emulator>
+<emulator name="KYTYPS5">
+    <rule type="staticpath">
+        <entry>%ESPATH%\Emulators\kytyps5\kyty_emulator.exe</entry>
+        <entry>%ESPATH%\..\Emulators\kytyps5\kyty_emulator.exe</entry>
+    </rule>
+</emulator>
 <emulator name="XENIA">
 	<rule type="staticpath">
 		<entry>%ESPATH%\Emulators\xenia\xenia_canary.exe</entry>
