@@ -28,6 +28,15 @@
 		<platform>ps4</platform>
 		<theme>ps4</theme>
 	</system>
+	<system>
+        <name>ps5</name>
+        <fullname>Sony PlayStation 5</fullname>
+        <path>%ROMPATH%\ps5</path>
+        <extension>.bin .BIN</extension>
+        <command label="KytyPS5 (Standalone)">%STARTDIR%=%EMUDIR% %EMULATOR_KYTYPS5% --game %ROM%</command>
+        <platform>ps5</platform>
+        <theme>ps5</theme>
+    </system>
 	<!-- <system>
 		<name>ps4-pkg</name>
 		<fullname>Sony PlayStation 4</fullname>
