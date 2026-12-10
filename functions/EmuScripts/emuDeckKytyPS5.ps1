@@ -16,6 +16,7 @@ function KYTYPS5_install(){
 
 function KYTYPS5_init(){
     setMSG "KytyPS5 - Configuration"
+    copyFromTo "$env:APPDATA\EmuDeck\backend\roms\ps5" "$romsPath\ps5"
     copyFromTo "$env:APPDATA\EmuDeck\backend\configs\kytyps5" "$KYTYPS5_configPath"
 
     KYTYPS5_setEmulationFolder
